@@ -14,7 +14,7 @@ When we think about it, the chicken needs to do the following:
 But there is a problem: The computer doesn't understand human language. In CoatiPython, You'll, obviously, use python.  
 Therefore you can use the reference of coati's functions [reference of coati's control-functions](https://github.com/J0J0HA/CoatiPython/wiki/Coding-with-Python#functions). If you never used python before, you should probably just copy the following and try to understand it or ask at the [discussions](https://github.com/J0J0HA/CoatiPython/discussions/new?category=q-a) page.  
 The (a) correct solution would be:  
-![Explained python code](https://user-images.githubusercontent.com/80523427/192103154-544d6144-f321-42ef-8b61-c4c2f78c0bbe.png)
+![Explained python code](https://user-images.githubusercontent.com/80523427/192105479-99ca0c26-b6a4-41bc-8b09-bfb7ea5fb6ff.png)
 ### 4. Testing
 Now press the ▶-button and look what the chicken does.  
 Does it walk the correct way and does it collect all worms?  
