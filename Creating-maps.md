@@ -1,5 +1,5 @@
 Creating maps is not that hard. At the current state, the size is fixed to be 10x10.
-### Selecting
+### Selecting items
 To select an item, click at the icon in the toolbar. The toolbar can be dragged horizonatlly if it get's in your way while editing.  
 ![Toolbar](https://user-images.githubusercontent.com/80523427/192101133-c4f993ca-a6f8-48c2-9d6c-fff979533e1d.png)  
 To get more information about the different items, just read [this wiki entry](https://github.com/J0J0HA/CoatiPython/wiki/Items).
