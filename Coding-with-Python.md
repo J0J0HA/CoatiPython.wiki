@@ -14,3 +14,13 @@ This sheet shows you the function, what it does, and the parallels to pythonkara
 | `.stone_right()`  | Checks if there is a stone to your right           | `.treeRight()`     | Checks if there is a tree to your right      |
 ### Kara like writing
 Since commit [1185f09](https://github.com/J0J0HA/CoatiPython/commit/1185f0922e470fc880ac1f94459fcce59c113f10) with `import kara` instead of `import coati` you are able to use the original kara commands. Notice that only the function-names change, not the design. It is planned to add different themes, so you can choose the 'kara'-Theme then.
+### Code execution
+The following is written for the execution UI implemented in [2dad194](https://github.com/J0J0HA/CoatiPython/commit/2dad19420f4e1331b3acc5e3cf230cbe3142be2a).  
+Here you see the button in the UI and what it does.  
+| Button | Function |
+|--------|----------|
+| ![run](https://user-images.githubusercontent.com/80523427/192116156-e8eb68b0-75c1-4faa-9930-0eb402e5c98a.png) | Execute the code |
+| ![stop](https://user-images.githubusercontent.com/80523427/192116184-4bbdcb5b-b32e-4711-a303-80e951233205.png) | Stop the code execution at the current position. |
+| ![skip](https://user-images.githubusercontent.com/80523427/192116217-5a57fe3a-f8d4-4a3d-9c2d-1d174b9ee6b2.png) | Skip the code execution to the end. (Notice #15) |
+With the speed-slider you can change the interval the states being applied in.  
+If you set it to immediately, All the states are being applied nearly at the same time. If you set it to 3, you'll need to wait 3 seconde after every move. I recommend to set it to 2.5.  
