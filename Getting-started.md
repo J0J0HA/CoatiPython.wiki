@@ -25,3 +25,5 @@ If you have questions, feel free to post them at the [discussions](https://githu
 If it didn't work:  
 > Try it again and compare your code to the example code above. Ckeck if there are typos or anything like that.  
 If you don't get your code to work or you don't find the mistake, feel free to post your code and your problem at the [discussions](https://github.com/J0J0HA/CoatiPython/discussions/new?category=q-a) page.
+### The solution
+The solution of the tutorial can be downloaded at: [tutorial-solution.coati](https://gist.github.com/J0J0HA/052ea33e7c790e9ebca2203b4d1d7bcf). You just have to import it via the "Import" button in the burger-menu.
